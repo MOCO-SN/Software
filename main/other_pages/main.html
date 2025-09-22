@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+  /* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f9;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+#appList {
+  list-style: none;
+  padding: 0;
+}
+
+#appList li {
+  padding: 10px;
+  margin: 5px 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+#appList li:hover {
+  background: #eaeaea;
+}
+
+</style>
+<body>
+  <div class="container">
+    <h1>Search Apps</h1>
+    <input type="text" id="searchInput" placeholder="Search for an app...">
+    <ul id="appList">
+      <li data-id="1">Spotify</li>
+      <li data-id="2">Instagram</li>
+      <li data-id="3">WhatsApp</li>
+      <li data-id="4">Facebook</li>
+      <li data-id="5">Twitter</li>
+      <li data-id="6">Snapchat</li>
+    </ul>
+  </div>
+  <script>
+    // script.js
+
+// Get references to the input and list elements
+const searchInput = document.getElementById('searchInput');
+const appList = document.getElementById('appList');
+
+// Add event listener for input
+searchInput.addEventListener('keyup', () => {
+  const filter = searchInput.value.toLowerCase();
+  const apps = appList.getElementsByTagName('li');
+  
+  // Loop through all list items and show/hide based on the filter
+  Array.from(apps).forEach(app => {
+    const text = app.textContent.toLowerCase();
+    if (text.includes(filter)) {
+      app.style.display = '';
+    } else {
+      app.style.display = 'none';
+    }
+  });
+});
+
+  </script>
+</body>
+</html>

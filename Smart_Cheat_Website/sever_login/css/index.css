@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://wallpaperaccess.com/full/388251.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+  align-items: center;
+   justify-content: center;
+  max-width: 700px;
+}
+
+/* Card */
+.login-card {
+  background: rgba(86, 86, 86, 0.8);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.login-card button:hover {
+  background-color: #357ab8;
+}
+
+/* Users Panel */
+.user-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  color: #333;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.user-panel h3 {
+  margin-bottom: 10px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 800px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+.remove-btn {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.remove-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 992px) {
+  .login-card, .user-panel {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .login-card h2 {
+    font-size: 20px;
+  }
+
+  .login-card input,
+  .login-card button {
+    font-size: 14px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  .container {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .login-card h2 {
+    font-size: 18px;
+  }
+
+  .login-card {
+    padding: 15px;
+  }
+
+  .user-panel {
+    padding: 15px;
+  }
+}

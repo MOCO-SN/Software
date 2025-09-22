@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <link rel="icon" type="image/jpg" sizes="" href="/assets/Sachin_pro.png">
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title> Verification || Protected </title>
+          <!--Google Fonts-->
+          <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<!--Stylesheets-->
+<style>
+          *,
+          *:before,
+          *:after {
+                    padding: 0;
+                    margin: 0;
+                    box-sizing: border-box;
+          }
+
+          body {
+                    background-color: #aeccee5f;
+          }
+
+          .popup {
+                    width: 350px;
+                    box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;position: absolute;
+                    transform: translate(-50%, -50%);
+                    left: 50%;
+                    top: 50%;
+                    padding: 20px 20px 20px;
+                    border: 2px solid rgb(239, 72, 100);
+                    border-radius: 8px;
+                    font-family: "Poppins", sans-serif;
+                    display: none;
+                    text-align: center;
+          }
+
+          .popup h2 {
+                    margin-top: 20px;
+                    font-size: 35px;
+          }
+          .popup h2 img{
+                    margin:-7px;
+                    width:60px;
+                    height:40px;
+          }
+
+          .popup p {
+                    font-size: 15px;
+                    text-align: center;
+                    margin: 20px 0;
+                    line-height: 25px;
+          }
+
+          button {
+                    display: block;
+                    width: 150px;
+                    position: relative;
+                    margin: 10px auto;
+                    text-align: center;
+                    background-color: #9fc6f28d;
+                    border-radius: 30px;
+                    color: #141010da;
+                    text-decoration: none;
+                    padding: 8px 0;
+                    border-color: rgb(0, 136, 255);
+                    box-shadow: rgba(238, 239, 241, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+          }
+          button:hover {
+                    display: block;
+                    width: 150px;
+                    position: relative;
+                    margin: 10px auto;
+                    text-align: center;
+                    background-color: #55f4f28d;
+                    border-radius: 30px;
+                    color: #141010da;
+                    text-decoration: none;
+                    padding: 8px 0;
+                    border-color: rgb(5, 247, 255);
+                    box-shadow: rgba(238, 239, 241, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+          }
+
+          .popup label {
+                    font-size: 24px;
+                   font-family: Arial, Helvetica, sans-serif;
+          }
+
+          .popup input {
+                    margin-top: 60px;
+                    padding: 10px 10px 10px;
+                    border-radius: 10px;
+                    border-color: aliceblue;
+                    margin: 10px;
+                    box-shadow: rgba(238, 239, 241, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+          }
+
+          .popup input:placeholder-shown {
+                    font-size: 15px;
+                    letter-spacing: .03cm;
+                    font-family: Georgia, 'Times New Roman', Times, serif;
+          }
+</style>
+
+<body>
+          <div class="popup">
+                    <h2>Auth here<img src="/assets/check.png"></h2>
+                    <p>Firstly verify your identity to show my private files..</p>
+                    <label>Enter Passkey</label><br>
+                    <input id="passkey" type="password" placeholder="Enter Passkey">
+                    <button onclick="passFunction()"> Verify me !</button>
+          </div>
+          <!--Script-->
+          <script type="text/javascript">
+                    window.addEventListener("load", function () {
+                              setTimeout(
+                                        function open(event) {
+                                                  document.querySelector(".popup").style.display = "block";
+                                        },
+                                        1000
+                              )
+                    });
+                    // pass auth
+                    var key = '143';
+                    var key1 = 'LOVE 020';
+                    var key2 = 'OUR SECRET';
+                    var key3 = 'MAI HU NA';
+                    function passFunction() {
+                              const input = document.getElementById("passkey");
+                              const value1 = input.value;
+                              alert(value1)
+                              if (value1 == key) {
+                                        alert("Passkey is Corret || Your are redirected soon.");
+                                        setTimeout(function () {
+                                                  window.location.href = "https://www.mediafire.com/folder/0qw57gbctdz79/PROJECT";
+                                        }, 1000);
+                              }
+                              else if(value1 == key1){
+                                        alert("Passkey is Corret || Your are redirected soon. ");
+                                        setTimeout(function () {
+                                                  window.location.href = "https://www.mediafire.com/folder/0qw57gbctdz79/PROJECT";
+                                        }, 1000);
+                              }
+                              else if(value1 == key2){
+                                        alert("Passkey is Corret || Your are redirected soon.");
+                                        setTimeout(function () {
+                                                  window.location.href = "https://www.mediafire.com/folder/0qw57gbctdz79/PROJECT";
+                                        }, 1000);
+                              }
+                              else if(value1 == key3){
+                                        alert("Passkey is Corret || Your are redirected soon.");
+                                        setTimeout(function () {
+                                                  window.location.href = "https://www.mediafire.com/folder/0qw57gbctdz79/PROJECT";
+                                        }, 1000);
+                              }
+                              else {
+                                        alert("Incorret Passkey || Please Enter Valid Passkey..")
+                              }
+                    }
+          </script>
+</body>
+
+</html>

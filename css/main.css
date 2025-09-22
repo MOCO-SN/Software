@@ -1,0 +1,250 @@
+/* ========= GLOBAL STYLES ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Poppins, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ========= NAVBAR ========= */
+nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(20, 20, 20, 0.7);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 65px;
+  padding: 0 25px;
+}
+
+.navLogo a {
+  color: #06c1db;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #06c1db;
+}
+
+/* Sidebar toggle (mobile) */
+.sidebarOpen,
+.siderbarClose {
+  font-size: 1.8rem;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+}
+
+/* ========= SEARCH BOX ========= */
+.searchBox {
+  position: relative;
+}
+
+.searchToggle {
+  cursor: pointer;
+}
+
+.search-field {
+  display: none;
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: rgba(30, 30, 30, 0.9);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.search-field input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* ========= APP LIST ========= */
+#appList {
+  margin: 120px auto 50px;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  list-style: none;
+  padding: 0 20px;
+}
+
+.cont {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 18px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cont:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.app_name {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #06c1db;
+}
+
+.apps_img img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  border-radius: 12px;
+}
+
+.cont h6 {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+/* ========= BUTTON ========= */
+.button-23 {
+  background: linear-gradient(135deg, #06c1db, #0ca6bd);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button-23:hover {
+  background: linear-gradient(135deg, #0ca6bd, #06c1db);
+  transform: scale(1.05);
+}
+
+/* ========= OVERLAY POPUP ========= */
+/* ========= OVERLAY POPUP FIX ========= */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 15, 15, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;   /* ✅ Centers vertically */
+  z-index: 2000;
+  padding: 20px;         /* Prevents content from touching edges */
+}
+
+.alert-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;           /* ✅ Makes it responsive */
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+.alert-box h2 {
+  color: #06c1db;
+  margin-bottom: 10px;
+}
+
+.alert-box hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 10px 0;
+}
+
+.btnok,
+.btnupdate {
+  margin: 10px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btnok {
+  background: #06c1db;
+  color: #fff;
+}
+
+.btnok:hover {
+  background: #0ca6bd;
+}
+
+.btnupdate {
+  background: #444;
+  color: #fff;
+}
+
+.btnupdate:hover {
+  background: #666;
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 768px) {
+  .sidebarOpen {
+    display: block;
+  }
+
+  .menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100%;
+    width: 250px;
+    background: rgba(20, 20, 20, 0.95);
+    transition: 0.4s;
+    padding-top: 80px;
+  }
+
+  .menu.active {
+    right: 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 18px;
+    padding-left: 20px;
+  }
+}

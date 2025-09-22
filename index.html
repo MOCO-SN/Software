@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/nav.css">
+  <link rel="icon" href="/assets/Sachin_pro.png">
+  <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+  <title>Free Mods Apk || With Cryomoco Studio's </title>
+</head>
+<body>
+  <div class="overlay" id="overlay">
+    <div class="alert-box">
+      <h2 class="h2">Notifications !</h2>
+      <hr>
+      <p>This website is Made By <b>Sachin.</b><br>
+        It contain Free Moded Apps.<br>
+        Which you can use for free.
+        <br>UI Version V6.1
+      </p>
+      <hr><button class="btnok" id="okBtn">OK</button>
+      <button class="btnupdate" id="updateBtn">Contact</button>
+    </div>
+  </div>
+  <nav>
+    <div class="nav-bar">
+      <i class='bx bx-menu sidebarOpen'></i>
+      <span class="logo navLogo"><a href="#">Cryomoco Studio's</a></span>
+      <div class="menu">
+        <div class="logo-toggle">
+          <span class="logo"><a href="#">Cryomoco Studio's</a></span>
+          <i class='bx bx-x siderbarClose'></i>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="https://sachinpro.surge.sh/#section-about">About</a></li>
+          <li><a href="https://sachinpro.surge.sh/">Portfolio</a></li>
+          <li><a href="https://sachinpro.surge.sh/#section-about">Services</a></li>
+        </ul>
+      </div>
+      <div class="darkLight-searchBox">
+        <div class="dark-light">
+          <!-- <i class='bx bx-moon moon'></i>
+                    <i class='bx bx-sun sun'></i> -->
+        </div>
+        <div class="searchBox">
+          <div class="searchToggle">
+            <i class='bx bx-x cancel'></i>
+            <i class='bx bx-search search'></i>
+          </div>
+
+          <div class="search-field">
+            <input type="text" placeholder="Search..." id="searchInput">
+            <i class='bx bx-search'></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <ul id="appList" style="margin-top:100px;"></ul>
+  </ul>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      fetch("apps.json")
+        .then(response => response.json())
+        .then(data => {
+          const appList = document.getElementById("appList");
+
+          data.forEach(app => {
+            const li = document.createElement("li");
+            li.setAttribute("data-id", app.id);
+            li.innerHTML = `
+                    <div class="cont">
+                      <h1 class="app_name">${app.name}</h1>
+                        <div class="apps_img">
+                            <img src="${app.image}" alt="img">
+                        </div>
+                        <h6>${app.title}</h6>
+                        <a href="${app.download}" target="_blank">
+                            <button class="button-23" role="button">Go to Download</button>
+                        </a>
+                    </div>
+                `;
+            appList.appendChild(li);
+          });
+        })
+        .catch(err => console.error("Error loading JSON:", err));
+    });
+
+  </script>
+  <script src="./js/script.js"></script>
+  <script src="./js/search.js"></script>
+  <script src="./js/startup.js"></script>
+</body>
+
+</html>
